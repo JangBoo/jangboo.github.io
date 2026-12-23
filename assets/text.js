@@ -1,7 +1,7 @@
 window.BOOK_TEXT = {
  COMB1: { about: "Buys short pullbacks in strong US stocks, and adds breakouts, a trend strategy and intraday breakout strategies on index and country markets. The aim is steady returns from many small, loosely related trades.",
-  live: "Live trading started with an earlier mix of strategies, and several were added in the autumn, so the live period and the backtest are not the same portfolio.",
-  caveat: "Intraday strategies trade often, so this portfolio is sensitive to trading costs." },
+  live: "Live trading started with an earlier mix of strategies, and several were added in the autumn, so the live period and the backtest are not the same portfolio. From 16 June to 24 November 2026 the backtest gained 13.1% and live trading gained 2.2%.",
+  caveat: "Intraday strategies trade often, so this portfolio is sensitive to trading costs. The backtest is also somewhat optimistic: a known order-timing flaw lets it replace some Friday orders using better information than live trading had. In an earlier version, correcting it lowered the annual return by about 3.4 percentage points and raised the maximum drawdown by 1.7." },
  COMB2: { about: "Combines Nasdaq-100 momentum and mean reversion with ETF rotation, a market-neutral stock strategy, a short strategy and intraday trend following on index ETFs.",
   live: "The amount of one October deposit is estimated, and late-July returns use trade-level records because the platform's equity feed was wrong for a few days. The result to 2 October (+23.98%) matches the broker's own figure (+23.94%).",
   caveat: "A large share of the backtest return comes from intraday trading with very high turnover. That is the part most sensitive to real trading costs and to size." },
